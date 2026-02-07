@@ -17,7 +17,7 @@ app.get("/", (req, res) => {
 
 mongoose
   .connect(
-    "mongodb+srv://admin:admin@backenddb.xfjouhg.mongodb.net/?appName=backenddb",
+    "mongodb+srv://admin:<password>@backenddb.xfjouhg.mongodb.net/?appName=backenddb",
   )
   .then(() => {
     console.log("Connected to the DB");
